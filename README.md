@@ -1,11 +1,12 @@
 
-<img width="1983" height="793" alt="ChatGPT Image Jul 14, 2026, 11_42_42 PM" src="https://github.com/user-attachments/assets/f285c4b2-30a9-4385-b5fe-88ce2e689d00" />
+<img width="1983" height="793" alt="water banner" src="https://github.com/user-attachments/assets/df988941-64be-4b29-b061-9c0ce792df7d" />
+
 
 # Hi, I'm Angelica Cortes Ortiz. 👋
 
-I'm a PhD Candidate in Data Science with a background in Chemical Engineering and Educational Research. My work focuses on applying artificial intelligence, machine learning, and time-series forecasting to environmental systems and decision support.
+I'm a PhD Candidate in Data Science with a background in Chemical Engineering and Educational Evaluation and Research. My work focuses on applying artificial intelligence, machine learning, and time-series forecasting to environmental systems and decision support.
 
-My current research explores how AI can improve drinking water treatment operations through accurate forecasting, explainable models, and operational analytics.
+My current research explores how AI can serve as an additional tool for operators in support of decision-making and water treatment plant operations.
 
 ---
 
@@ -37,6 +38,15 @@ My current research explores how AI can improve drinking water treatment operati
 - Python
 - R
 
+**Data Science Tools**
+- Matlab
+- SPSS
+- Knime
+
+**Data Visualization Tools**
+- Tableau
+- PowerBi
+
 **Machine Learning**
 
 - TensorFlow
@@ -46,6 +56,7 @@ My current research explores how AI can improve drinking water treatment operati
 
 **Time Series**
 
+- Exponential Smoothing
 - ARIMA
 - SARIMA
 - SARIMAX
@@ -71,11 +82,11 @@ My current research explores how AI can improve drinking water treatment operati
 
 ## Education
 
-🎓 PhD Candidate — Data Science
+🎓 PhD Candidate — Data Science (National University) 🤖
 
-🎓 M.S. — Educational Research & Evaluation
+🎓 M.S. — Educational Research & Evaluation (University of Puerto Rico, Rio Piedras Campus) 📚
 
-🎓 B.S. — Chemical Engineering
+🎓 B.S. — Chemical Engineering (University of Puerto Rico, Mayaguez Campus) 🧪
 
 ---
 
