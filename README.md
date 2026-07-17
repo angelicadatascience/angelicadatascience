@@ -2,7 +2,7 @@
 <img width="1983" height="793" alt="water banner" src="https://github.com/user-attachments/assets/df988941-64be-4b29-b061-9c0ce792df7d" />
 
 
-# Hi, I'm Angelica Cortes Ortiz. 👋
+# Hi, I'm Angelica Cortes Ortiz. 👋 I am from Puerto Rico 🌴🌺, living in Maryland 🦀. 
 
 I'm a PhD Candidate in Data Science with a background in Chemical Engineering and Educational Evaluation and Research. My work focuses on applying artificial intelligence, machine learning, and time-series forecasting to environmental systems and decision support.
 
